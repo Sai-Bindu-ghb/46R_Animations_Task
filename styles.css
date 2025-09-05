@@ -1,0 +1,226 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    height: 600px;
+    align-items: center;
+}
+.container-1{
+    height:100px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:-5%;
+    animation-name: wave;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+  
+    
+}
+@keyframes wave {
+    from{
+        transform: scaleY(0);
+    }
+    to{
+        transform:scaleY(1);
+    }
+}
+.container-2{
+    height:150px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave1;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+
+@keyframes wave1 {
+    from{
+        transform: scaleY(1.5);
+    }
+    to{
+        transform:scaleY(0.5);
+    }
+}
+.container-3{
+    height:180px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave3;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+
+@keyframes wave3 {
+    from{
+        transform: scaleY(0);
+    }
+    to{
+        transform:scaleY(1);
+    }
+}
+.container-4{
+    height:200px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave4;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+
+@keyframes wave4 {
+    from{
+        transform: scaleY(1);
+    }
+    to{
+        transform:scaleY(0.5);
+    }
+}
+.container-5{
+    height:100px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave5;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+
+@keyframes wave5 {
+    from{
+        transform: scaleY(1);
+    }
+    to{
+        transform:scaleY(1.5);
+    }
+}
+
+.container-6{
+height:160px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave3;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+.container-7{
+height:150px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave4;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+.container-8{
+height:100px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave5;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+.container-9{ 
+    height:190px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave3;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+
+}
+.container-10{
+height:160px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave1;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+.container-11{ 
+    height:150px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave3;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+
+}
+.container-12{
+height:100px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave1;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+   
+}
+.container-13{
+height:160px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+.container-14{
+height:130px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave1;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
+.container-15{
+height:100px;
+    width:15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left:10px;
+    animation-name: wave;
+    animation-duration: 1s;
+   
+    animation-iteration-count: infinite;
+}
